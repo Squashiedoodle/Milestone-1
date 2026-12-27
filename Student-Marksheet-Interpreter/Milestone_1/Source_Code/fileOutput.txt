@@ -1,0 +1,5 @@
+> PRINT students;
+student_id,student_name,quiz1,quiz2
+001,Ali,80,90
+002,John,75,85
+002,LOL,95,88
